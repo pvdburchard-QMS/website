@@ -1,0 +1,141 @@
+.u-section-1 .u-sheet-1 {
+  min-height: 1023px;
+}
+
+.u-section-1 .u-group-1 {
+  width: 1063px;
+  min-height: 767px;
+  height: auto;
+  margin: 64px 106px 60px auto;
+}
+
+.u-section-1 .u-container-layout-1 {
+  padding-bottom: 0;
+}
+
+.u-section-1 .u-text-1 {
+  font-weight: 400;
+  margin: 20px 51px 0 20px;
+}
+
+.u-section-1 .u-text-2 {
+  margin: 20px 129px 0 20px;
+}
+
+.u-section-1 .u-btn-1 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: none;
+  font-size: 1rem;
+  margin: 80px auto 0 20px;
+}
+
+@media (max-width: 1399px) {
+  .u-section-1 .u-group-1 {
+    height: auto;
+  }
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-group-1 {
+    width: 940px;
+    margin-right: 0;
+  }
+
+  .u-section-1 .u-text-1 {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .u-section-1 .u-text-2 {
+    margin-right: 26px;
+    margin-left: 0;
+  }
+
+  .u-section-1 .u-btn-1 {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-group-1 {
+    width: 720px;
+  }
+
+  .u-section-1 .u-container-layout-1 {
+    padding-bottom: 0;
+  }
+
+  .u-section-1 .u-text-2 {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 838px;
+  }
+
+  .u-section-1 .u-group-1 {
+    width: 540px;
+    margin-bottom: 7px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-group-1 {
+    width: 340px;
+  }
+}@font-face {
+  font-family: 'open-sans-v44-latin-regular';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-regular.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-700';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-700.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-300';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-300.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-600';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-600.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-italic';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-italic.woff2);
+}
+/* page-custom-fonts */
+@font-face {
+  font-family: 'open-sans-v44-latin-600';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-600.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-regular';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-regular.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-300';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-300.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-700';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-700.woff2);
+}@font-face {
+  font-family: 'open-sans-v44-latin-italic';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/open-sans-v44-latin-italic.woff2);
+}

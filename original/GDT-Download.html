@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html style="font-size: 16px;" lang="de"><head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="keywords" content="GDT Download, GDT 3.5, Gerätedatentransfer, GDT Schnittstelle, Datensatzbeschreibung GDT, GDT Spezifikation, Praxisverwaltungssoftware Schnittstelle, QMS e.V.">
+    <meta name="description" content="Schnittstellenspezifikation GDT 3.5 für Praxisverwaltungssoftware und Medizingeräte zum Download. Offizielle Dokumente des Qualitätsring Medizinische Software (QMS) e.V.">
+    <meta property="og:title" content="GDT-Download – GDT 3.5 Spezifikation | QMS">
+    <meta property="og:image" content="https://www.qms-standards.de/images/Open-Graph-QMS-GDT-Download1.jpg">
+    <title>GDT-Download – GDT 3.5 Spezifikation des QMS</title>
+    <link rel="stylesheet" href="nicepage.css" media="screen">
+<link rel="stylesheet" href="GDT-Download.css" media="screen">
+    <script class="u-script" type="text/javascript" src="jquery.js" defer=""></script>
+    <script class="u-script" type="text/javascript" src="nicepage.js" defer=""></script>
+    <script type="application/ld+json"> {
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://www.q26dev.qms-standards.de/GDT-Download.html#technical",
+  "url": "https://www.q26dev.qms-standards.de/GDT-Download.html",
+  "headline": "GDT 3.5 – Gerätedatentransfer zwischen Praxissoftware und Medizingeräten",
+  "name": "GDT 3.5 – Spezifikation und Dokumentation",
+  "description": "Technische Dokumentation zum GDT-Standard für den Datenaustausch zwischen Praxisverwaltungssystemen und medizintechnischen Geräten in der ambulanten Versorgung.",
+  "author": {
+    "@id": "https://www.q26dev.qms-standards.de/#organization"
+  },
+  "publisher": {
+    "@id": "https://www.q26dev.qms-standards.de/#organization"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "GDT (Gerätedatentransfer)"
+  },
+  "isPartOf": {
+    "@id": "https://www.q26dev.qms-standards.de/#website"
+  },
+  "inLanguage": "de-DE"
+} </script>
+    <script type="application/ld+json"> {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.q26dev.qms-standards.de/GDT-Download.html#faq",
+  "url": "https://www.q26dev.qms-standards.de/GDT-Download.html#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was ist GDT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GDT steht für Gerätedatentransfer. Der Standard ermöglicht den strukturierten Datenaustausch zwischen Praxisverwaltungssystemen (PVS) und medizintechnischen Geräten in der ambulanten Versorgung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche GDT-Version ist aktuell?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GDT 3.5 ist die aktuell vom QMS veröffentlichte stabile Version. Ältere Versionen wie GDT 2.1 und GDT 3.1 sind weiterhin im Markt verbreitet. Der QMS stellt die verfügbaren Versionen und Dokumentationen entsprechend den jeweiligen Zugangsbedingungen bereit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Systeme können über GDT Daten austauschen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GDT verbindet Praxisverwaltungssysteme mit medizintechnischen Geräten und anderen Systemen, die den GDT-Standard implementieren. Dadurch können unter anderem Patientendaten, Untersuchungsaufträge und Untersuchungsergebnisse zwischen den beteiligten Systemen ausgetauscht werden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was enthält das GDT-3.5-Starterpaket?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das Starterpaket enthält die deutsche GDT-3.5-Dokumentation mit Datensatzbeschreibung, Anhang und Best Practice sowie das GDT-3.5-Prüfmodul und Beispieldateien."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wo finde ich die GDT-Spezifikation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die öffentlich verfügbaren Dokumente zu GDT 3.5 können auf dieser Seite heruntergeladen werden. Dazu gehören die Dokumentenlandkarte, die Spezifikationsunterlagen, das Starterpaket, das Prüfmodul und Beispieldateien. Weitere GDT-Versionen und Unterlagen stehen QMS-Mitgliedern zur Verfügung."
+      }
+    }
+  ],
+  "inLanguage": "de-DE"
+} </script>
+    <link rel="canonical" href="https://www.qms-standards.de/GDT-Download.html">
+    <link rel="icon" href="images/favicon2.ico">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <script type="application/ld+json">{
+		"@context": "http://schema.org",
+		"@type": "Organization",
+		"name": "QMS-2026-V5 LIVE",
+		"url": "https://www.qms-standards.de/GDT-Download.html",
+		"logo": "images/QMS-Logo-RGB-White1.svg"
+}</script>
+    <meta name="theme-color" content="#3a8a84">
+    <meta property="og:description" content="Schnittstellenspezifikation GDT 3.5 für Praxisverwaltungssoftware und Medizingeräte zum Download. Offizielle Dokumente des Qualitätsring Medizinische Software (QMS) e.V.">
+    <meta property="og:url" content="https://www.qms-standards.de/GDT-Download.html">
+    <meta property="og:type" content="website">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.qms-standards.de/#organization",
+      "name": "Qualitätsring Medizinische Software e.V.",
+      "alternateName": "QMS",
+      "url": "https://www.qms-standards.de/",
+      "description": "Fachverband für Lösungsanbieter im IT-Markt der ambulanten medizinischen Versorgung in Deutschland.",
+      "foundingDate": "1992"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.qms-standards.de/#website",
+      "url": "https://www.qms-standards.de/",
+      "name": "QMS – Qualitätsring Medizinische Software",
+      "description": "Fachverband für Lösungsanbieter im IT-Markt der ambulanten medizinischen Versorgung.",
+      "publisher": {
+        "@id": "https://www.qms-standards.de/#organization"
+      },
+      "inLanguage": "de-DE"
+    }
+  ]
+}
+</script><meta name="referrer" content="origin"><meta data-intl-tel-input-cdn-path="intlTelInput/"></head>
+  <body data-path-to-root="./" data-include-products="false" class="u-body u-clearfix u-xxl-mode" data-lang="de"><header class="u-clearfix u-header u-palette-1-base" id="header"><div class="u-clearfix u-sheet u-valign-middle-sm u-sheet-1">
+        <a href="./" data-page-id="938218406" class="u-enable-responsive u-image u-logo u-image-1" data-image-width="300" data-image-height="114">
+          <img src="images/QMS-Logo-RGB-White1.svg" class="u-logo-image u-logo-image-1" title="Öffnet die Startseite des QMS" alt="Logo des QMS">
+        </a>
+        <nav class="u-align-right u-menu u-menu-one-level u-offcanvas u-menu-1" role="navigation" data-position="Menu">
+          <div class="menu-collapse u-custom-font" style="font-size: 1.125rem; letter-spacing: 1px; font-family: open-sans-v44-latin-regular;">
+            <a class="u-button-style u-custom-left-right-menu-spacing u-custom-padding-bottom u-custom-text-active-color u-custom-text-color u-custom-text-decoration u-custom-text-hover-color u-custom-top-bottom-menu-spacing u-hamburger-link u-nav-link u-text-active-white u-text-hover-palette-3-base u-text-white u-hamburger-link-1" href="#" tabindex="-1" aria-label="Open menu" aria-controls="f636">
+              <svg class="u-svg-link" viewBox="0 0 24 24"><use xlink:href="#menu-hamburger"></use></svg>
+              <svg class="u-svg-content" version="1.1" id="menu-hamburger" viewBox="0 0 16 16" x="0px" y="0px" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg"><g><rect y="1" width="16" height="2"></rect><rect y="7" width="16" height="2"></rect><rect y="13" width="16" height="2"></rect>
+</g></svg>
+            </a>
+          </div>
+          <div class="u-custom-menu u-nav-container">
+            <ul class="u-custom-font u-nav u-unstyled u-nav-1" role="menubar"><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-white u-text-hover-palette-3-base u-text-white u-nav-link-2" href="./">Startseite</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-white u-text-hover-palette-3-base u-text-white u-nav-link-2" href="Marktgestaltung.html">Marktgestaltung</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-white u-text-hover-palette-3-base u-text-white u-nav-link-2" href="Netzwerk.html">Netzwerk</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link u-text-active-white u-text-hover-palette-3-base u-text-white u-nav-link-2" href="Mitgliedschaft.html">Mitgliedschaft</a>
+</li></ul>
+          </div>
+          <div class="u-custom-menu u-nav-container-collapse" id="f636" role="region" aria-label="Menu panel">
+            <div class="u-black u-container-style u-inner-container-layout u-opacity u-opacity-95 u-sidenav">
+              <div class="u-inner-container-layout u-sidenav-overflow">
+                <div class="u-menu-close" tabindex="-1" aria-label="Close menu"></div>
+                <ul class="u-align-left u-nav u-popupmenu-items u-unstyled u-nav-2" role="menubar"><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="./">Startseite</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="Marktgestaltung.html">Marktgestaltung</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="Netzwerk.html">Netzwerk</a>
+</li><li role="none" class="u-nav-item"><a role="menuitem" class="u-button-style u-nav-link" href="Mitgliedschaft.html">Mitgliedschaft</a>
+</li></ul>
+              </div>
+            </div>
+            <div class="u-black u-menu-overlay u-opacity u-opacity-70"></div>
+          </div>
+        </nav>
+      </div></header>
+    <section class="u-clearfix u-section-1" id="heo-gdt-download">
+      <div class="u-clearfix u-sheet u-valign-bottom-xs u-sheet-1">
+        <div class="u-container-style u-expanded-width-md u-expanded-width-sm u-expanded-width-xs u-group u-shape-rectangle u-group-1">
+          <div class="u-container-layout u-container-layout-1">
+            <h1 class="u-align-left u-text u-text-body-color u-text-1"><b>GDT 3.5 –
+Gerätedatentransfer&nbsp;</b>
+            </h1>
+            <p class="u-align-left u-large-text u-text u-text-variant u-text-2"> GDT (Gerätedatentransfer) ist ein
+Schnittstellenstandard für den Datenaustausch zwischen
+Praxisverwaltungssystemen (PVS) und medizintechnischen Geräten in der
+ambulanten Versorgung. Der vom QMS gepflegte Standard ermöglicht den
+standardisierten Austausch von Patientendaten, Untersuchungsaufträgen und
+Untersuchungsergebnissen zwischen den beteiligten Systemen.&nbsp;<br>
+              <br>GDT 3.5 ist die aktuell vom QMS veröffentlichte
+stabile Version. Im Markt sind daneben weiterhin ältere GDT-Versionen
+verbreitet. Auf dieser Seite stellt der QMS die öffentlich verfügbaren
+Dokumentationen, das GDT-3.5-Starterpaket, das Prüfmodul und Beispieldateien
+bereit.<br>
+              <br>
+              <a href="">
+                <br>
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="u-align-center u-clearfix u-container-align-center u-hidden u-section-2" id="block-2">
+      <div class="u-clearfix u-sheet u-valign-middle-sm u-sheet-1">
+        <div class="u-accordion u-collapsed-by-default u-faq u-spacing-12 u-accordion-1" role="tablist">
+          <div class="u-accordion-item">
+            <a class="u-accordion-link u-border-2 u-border-active-white u-button-style u-custom-font u-text-active-black u-text-black u-text-hover-palette-3-base u-accordion-link-1" id="link-accordion-6327" aria-controls="accordion-6327" aria-selected="false" role="tab"><span class="u-accordion-link-text"><b>Nutzungsbedingungen GDT durchlesen</b></span><span class="u-accordion-link-icon u-border-2 u-border-active-palette-5-dark-1 u-border-palette-5-dark-1 u-icon u-icon-circle u-text-active-palette-5-dark-1 u-text-palette-5-dark-1 u-icon-1"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 16 16" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-8021"></use></svg><svg class="u-svg-content" viewBox="0 0 16 16" x="0px" y="0px" id="svg-8021" style=""><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6
+	c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"></path></svg></span>
+            </a>
+            <div class="u-accordion-pane u-container-style u-shape-rectangle u-accordion-pane-1" id="accordion-6327" aria-labelledby="link-accordion-6327" role="tabpanel">
+              <div class="u-container-layout u-container-layout-1">
+                <div class="fr-view u-clearfix u-rich-text u-text u-text-1">
+                  <p dir="ltr" id="isPasted">Die vom <strong id="isPasted">QMS e.V.</strong> veröffentlichten <a class="u-active-none u-border-none u-btn u-button-link u-button-style u-file-link u-hover-none u-none u-btn-1" href="np://user.desktop.nicepage.com/Site_65382046/files/QMS-Beitrittserklarung-2026-Form.pdf" target="_blank"><span class="u-text-palette-1-base">Schnittstellenspezifikationen</span>
+                    </a>
+                    <strong>GDT 2.1, GDT 3.1 und GDT 3.5</strong> werden nach bestem Wissen und mit größtmöglicher Sorgfalt erstellt. Eine Gewähr für Vollständigkeit, Fehlerfreiheit, Aktualität oder die Eignung für einen bestimmten Zweck wird jedoch nicht übernommen.
+                  </p>
+                  <p dir="ltr">
+                    <br>
+                  </p>
+                  <p dir="ltr">Die Nutzung und Implementierung der GDT-Schnittstellen erfolgt auf eigene Verantwortung. Der QMS e.V. übernimmt insbesondere keine Haftung für Schäden, Fehlfunktionen, Datenverluste oder sonstige Beeinträchtigungen, die aus der Nutzung oder Implementierung der Spezifikationen entstehen, soweit gesetzlich zulässig.</p>
+                  <p dir="ltr">
+                    <br>
+                  </p>
+                  <p dir="ltr">Für die technisch und fachlich korrekte Implementierung sowie die Prüfung der Funktionsfähigkeit und Eignung in der jeweiligen Systemumgebung ist ausschließlich der jeweilige Hersteller bzw. Anwender verantwortlich.Die Spezifikationen können jederzeit geändert, ergänzt oder durch neuere Versionen ersetzt werden. Es liegt in der Verantwortung des Nutzers, die jeweils aktuelle und für seinen Anwendungsfall geeignete Version zu verwenden.</p>
+                  <p dir="ltr">
+                    <br>
+                  </p>
+                  <p dir="ltr">
+                    <strong>Jeder, der die o.g. Schnittstellenbeschreibungen nutzt, erkennt diese Bedingungen an.</strong>
+                  </p>
+                  <p dir="ltr">
+                    <br>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="u-clearfix u-gradient u-section-3" id="a-starterpaket">
+      <div class="u-clearfix u-sheet u-valign-middle-xxl u-sheet-1">
+        <div class="u-container-style u-group u-shape-rectangle u-group-1">
+          <div class="u-container-layout u-container-layout-1">
+            <h2 class="u-align-left u-text u-text-black u-text-default u-text-1"> GDT-Starterpaket für die Implementierung</h2>
+            <p class="u-align-left u-large-text u-text u-text-variant u-text-2"> Das Starterpaket unterstützt Hersteller und
+Entwickler bei der Implementierung und Prüfung der GDT-3.5-Schnittstelle. Es
+enthält die deutsche Dokumentation, das GDT-3.5-Prüfmodul und Beispieldateien.<br>
+              <br>
+            </p>
+          </div>
+        </div>
+        <div class="u-container-style u-expanded-width-md u-expanded-width-sm u-expanded-width-xs u-gradient u-group u-shape-rectangle u-group-2" data-animation-name="customAnimationIn" data-animation-duration="1000" data-animation-delay="0" data-animation-out="0">
+          <div class="u-container-layout u-container-layout-2">
+            <p class="u-text u-text-3"> ℹ️</p>
+            <div class="custom-expanded u-align-center-xs u-align-left-lg u-align-left-md u-align-left-sm u-align-left-xl u-align-left-xxl u-container-align-left-xl u-container-align-left-xxl u-container-style u-group u-shape-rectangle u-group-3">
+              <div class="u-container-layout u-container-layout-3">
+                <p class="u-custom-font u-large-text u-text u-text-variant u-text-4">Mit dem unentgeltlichen Herunterladen der Dokumente stimmen Sie den&nbsp;<a href="GDT-Nutzungsbedingungen.html" data-page-id="73853023" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-active-grey-50 u-text-hover-palette-3-base u-text-palette-1-base u-btn-1" title="GDT-Nutzungsbedingungen">→ allgemeinen Nutzungsbedingungen zum GDT</a>&nbsp; zu.<a href="">
+                    <br>
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="u-clearfix u-section-4" id="b-downlaods">
+      <div class="u-clearfix u-sheet u-valign-bottom-md u-sheet-1">
+        <div class="custom-expanded u-align-left u-container-align-left u-container-style u-group u-shape-rectangle u-group-1" data-animation-name="customAnimationIn" data-animation-duration="1000" data-animation-delay="0" data-animation-out="0">
+          <div class="u-container-layout u-container-layout-1">
+            <h3 class="u-align-left u-text u-text-1"><span style="font-weight: 700;"></span>GDT 3.5 Starterpaket 🇩🇪
+            </h3>
+            <ul class="u-text u-text-2">
+              <li><span style="font-weight: 700;"></span> GDT 3.5 Deutsche Version (Datensatzbeschreibung, Anhang, Best Practice)
+              </li>
+              <li>Prüfmodul GDT 3.5 1.0.4</li>
+              <li>Beispieldateien</li>
+            </ul>
+            <a href="https://www.q26dev.qms-standards.de/GDT/Starterpaket_GDT_3.5.zip" class="u-btn u-button-style u-btn-1" title="Download GDT Starterpaket 3.5, deutsche Version" target="_blank">→ Starterpaket downloaden</a>
+          </div>
+        </div>
+        <div class="u-container-style u-expanded-width-xs u-group u-shape-rectangle u-group-2" data-animation-name="customAnimationIn" data-animation-duration="1000" data-animation-delay="0" data-animation-out="0">
+          <div class="u-container-layout u-container-layout-2">
+            <h3 class="u-align-left u-text u-text-palette-5-dark-1 u-text-3"><span style="font-weight: 700;"></span>GDT 2.1 Starter pack&nbsp;🇬🇧
+            </h3>
+            <ul class="u-text u-text-4">
+              <li><span style="font-weight: 700;"></span> GDT 2.1 English version (​Interface Description)
+              </li>
+            </ul>
+            <a href="files/GDT_2_1_0501_english.pdf" class="u-btn u-button-style u-file-link u-btn-2" title="Download GDT Starter Pack 2.1, english Version" target="_blank">→ Downloaden Starter pack</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="u-clearfix u-section-5" id="c-weitere-gdt-versionen">
+      <div class="u-clearfix u-sheet u-sheet-1">
+        <div class="u-container-style u-expanded-width-md u-expanded-width-sm u-expanded-width-xs u-gradient u-group u-radius u-shape-round u-group-1" data-animation-name="customAnimationIn" data-animation-duration="1000" data-animation-delay="0" data-animation-out="0">
+          <div class="u-container-layout u-container-layout-1">
+            <p class="u-text u-text-default u-text-1"> 🔐</p>
+            <div class="custom-expanded u-align-left u-container-align-left u-container-align-left-lg u-container-align-left-md u-container-align-left-xl u-container-align-left-xxl u-container-style u-group u-shape-rectangle u-group-2">
+              <div class="u-container-layout u-container-layout-2">
+                <h3 class="u-text u-text-default u-text-2">Weitere GDT-Versionen&nbsp;<br>
+                </h3>
+                <p class="u-large-text u-text u-text-variant u-text-3" data-animation-name="customAnimationIn" data-animation-duration="1000" data-animation-delay="0" data-animation-out="0"> Neben der hier angebotenen aktuellen GDT-Version 3.5 sind auch noch ältere Versionen des GDT weit verbreitet. Zugang zu allen Versionen erhalten Sie als QMS-Mitglied.&nbsp;&nbsp;<br>
+                </p>
+                <a href="Mitgliedschaft.html" data-page-id="1556615370" class="u-border-none u-btn u-button-style u-hidden-xs u-hover-palette-3-dark-1 u-palette-1-dark-1 u-btn-1" title="Link zu den Vorteilen für Mitglieder">→ Als Mitglied weitere Unterlagen erhalten</a>
+                <a href="" class="u-align-left-xs u-border-none u-btn u-button-style u-hidden-lg u-hidden-md u-hidden-sm u-hidden-xl u-hidden-xxl u-hover-palette-3-dark-1 u-palette-1-dark-1 u-btn-2">→ Weitere Unterlagen erhalten</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="u-align-center u-clearfix u-container-align-center u-container-align-center-xxl u-section-6" id="block-3">
+      <div class="u-clearfix u-sheet u-sheet-1">
+        <h2 class="u-align-left u-text u-text-1"> Häufige Fragen zum GDT</h2>
+        <div class="u-accordion u-collapsed-by-default u-faq u-spacing-12 u-accordion-1" role="tablist">
+          <div class="u-accordion-item">
+            <a class="u-accordion-link u-border-1 u-border-active-white u-border-black u-border-hover-palette-1-dark-1 u-border-no-left u-border-no-right u-border-no-top u-button-style u-custom-font u-text-active-black u-text-black u-text-hover-palette-1-dark-1 u-accordion-link-1" id="link-accordion-6327" aria-controls="accordion-6327" aria-selected="false" role="tab"><span class="u-accordion-link-text">Was ist GDT?</span><span class="u-accordion-link-icon u-border-2 u-border-active-palette-5-dark-1 u-border-palette-5-dark-1 u-icon u-icon-circle u-text-active-palette-5-dark-1 u-text-palette-5-dark-1 u-icon-1"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 16 16" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-8021"></use></svg><svg class="u-svg-content" viewBox="0 0 16 16" x="0px" y="0px" id="svg-8021" style=""><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6
+	c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"></path></svg></span>
+            </a>
+            <div class="u-accordion-pane u-container-style u-shape-rectangle u-accordion-pane-1" id="accordion-6327" aria-labelledby="link-accordion-6327" role="tabpanel">
+              <div class="u-container-layout u-container-layout-1">
+                <div class="fr-view u-clearfix u-rich-text u-text u-text-2">
+                  <p>GDT steht für Gerätedatentransfer. Der Standard ermöglicht den strukturierten Datenaustausch zwischen Praxisverwaltungssystemen (PVS) und medizintechnischen Geräten in der ambulanten Versorgung.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="u-accordion-item">
+            <a class="u-accordion-link u-border-1 u-border-active-white u-border-black u-border-hover-palette-1-dark-1 u-border-no-left u-border-no-right u-border-no-top u-button-style u-custom-font u-text-active-black u-text-black u-text-hover-palette-1-dark-1 u-accordion-link-2" id="link-accordion-4aab" aria-controls="accordion-4aab" aria-selected="false" role="tab"><span class="u-accordion-link-text">Welche GDT-Version ist aktuell?</span><span class="u-accordion-link-icon u-border-2 u-border-active-palette-5-dark-1 u-border-palette-5-dark-1 u-icon u-icon-circle u-text-active-palette-5-dark-1 u-text-palette-5-dark-1 u-icon-2"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 16 16" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-3470"></use></svg><svg class="u-svg-content" viewBox="0 0 16 16" x="0px" y="0px" id="svg-3470" style=""><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6
+	c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"></path></svg></span>
+            </a>
+            <div class="u-accordion-pane u-container-style u-shape-rectangle u-accordion-pane-2" id="accordion-4aab" aria-labelledby="link-accordion-4aab" role="tabpanel">
+              <div class="u-container-layout u-container-layout-2">
+                <div class="fr-view u-clearfix u-rich-text u-text u-text-3">
+                  <p>GDT 3.5 ist die aktuell vom QMS veröffentlichte stabile Version. Ältere Versionen wie GDT 2.1 und GDT 3.1 sind weiterhin im Markt verbreitet. Der QMS stellt die verfügbaren Versionen und Dokumentationen entsprechend den jeweiligen Zugangsbedingungen bereit.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="u-accordion-item">
+            <a class="u-accordion-link u-border-1 u-border-active-white u-border-black u-border-hover-palette-1-dark-1 u-border-no-left u-border-no-right u-border-no-top u-button-style u-custom-font u-text-active-black u-text-black u-text-hover-palette-1-dark-1 u-accordion-link-3" id="link-accordion-eb1f" aria-controls="accordion-eb1f" aria-selected="false" role="tab"><span class="u-accordion-link-text">Welche Systeme können über GDT Daten austauschen?</span><span class="u-accordion-link-icon u-border-2 u-border-active-palette-5-dark-1 u-border-palette-5-dark-1 u-icon u-icon-circle u-text-active-palette-5-dark-1 u-text-palette-5-dark-1 u-icon-3"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 16 16" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-e07d"></use></svg><svg class="u-svg-content" viewBox="0 0 16 16" x="0px" y="0px" id="svg-e07d" style=""><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6
+	c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"></path></svg></span>
+            </a>
+            <div class="u-accordion-pane u-container-style u-shape-rectangle u-accordion-pane-3" id="accordion-eb1f" aria-labelledby="link-accordion-eb1f" role="tabpanel">
+              <div class="u-container-layout u-container-layout-3">
+                <div class="fr-view u-clearfix u-rich-text u-text u-text-4">
+                  <p>GDT verbindet Praxisverwaltungssysteme mit medizintechnischen Geräten und anderen Systemen, die den GDT-Standard implementieren. Dadurch können unter anderem Patientendaten, Untersuchungsaufträge und Untersuchungsergebnisse zwischen den beteiligten Systemen ausgetauscht werden.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="u-accordion-item">
+            <a class="u-accordion-link u-border-1 u-border-active-white u-border-black u-border-hover-palette-1-dark-1 u-border-no-left u-border-no-right u-border-no-top u-button-style u-custom-font u-text-active-black u-text-black u-text-hover-palette-1-dark-1 u-accordion-link-4" id="link-da67" role="tab" aria-controls="da67" aria-selected="false"><span class="u-accordion-link-text">Was enthält das GDT-3.5-Starterpaket?</span><span class="u-accordion-link-icon u-border-2 u-border-active-palette-5-dark-1 u-border-palette-5-dark-1 u-icon u-icon-circle u-text-active-palette-5-dark-1 u-text-palette-5-dark-1 u-icon-4"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 16 16" style=""><use xlink:href="#svg-3a18"></use></svg><svg class="u-svg-content" viewBox="0 0 16 16" x="0px" y="0px" id="svg-3a18"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6
+	c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"></path></svg></span>
+            </a>
+            <div class="u-accordion-pane u-container-style u-shape-rectangle u-accordion-pane-4" id="da67" role="tabpanel" aria-labelledby="link-da67">
+              <div class="u-container-layout u-container-layout-4">
+                <div class="fr-view u-clearfix u-rich-text u-text">
+                  <p>Das Starterpaket enthält die deutsche GDT-3.5-Dokumentation mit Datensatzbeschreibung, Anhang und Best Practice sowie das GDT-3.5-Prüfmodul und Beispieldateien.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="u-accordion-item">
+            <a class="u-accordion-link u-border-1 u-border-active-white u-border-black u-border-hover-palette-1-dark-1 u-border-no-left u-border-no-right u-border-no-top u-button-style u-custom-font u-text-active-black u-text-black u-text-hover-palette-1-dark-1 u-accordion-link-5" id="link-7abb" role="tab" aria-controls="7abb" aria-selected="false"><span class="u-accordion-link-text">Wo finde ich die GDT-Spezifikationen?</span><span class="u-accordion-link-icon u-border-2 u-border-active-palette-5-dark-1 u-border-palette-5-dark-1 u-icon u-icon-circle u-text-active-palette-5-dark-1 u-text-palette-5-dark-1 u-icon-5"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 16 16" style=""><use xlink:href="#svg-a320"></use></svg><svg class="u-svg-content" viewBox="0 0 16 16" x="0px" y="0px" id="svg-a320"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6
+	c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"></path></svg></span>
+            </a>
+            <div class="u-accordion-pane u-container-style u-shape-rectangle u-accordion-pane-5" id="7abb" role="tabpanel" aria-labelledby="link-7abb">
+              <div class="u-container-layout u-container-layout-5">
+                <div class="fr-view u-clearfix u-rich-text u-text">
+                  <p>Die öffentlich verfügbaren Dokumente zu GDT 3.5 können auf dieser Seite heruntergeladen werden. Dazu gehören die Dokumentenlandkarte, die Spezifikationsunterlagen, das Starterpaket, das Prüfmodul und Beispieldateien. Weitere GDT-Versionen und Unterlagen stehen QMS-Mitgliedern zur Verfügung.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+    
+    
+    
+    
+    <footer class="u-align-center u-clearfix u-container-align-center u-container-align-center-xxl u-footer u-white u-footer" id="footer"><div class="u-expanded-width u-shape u-shape-rectangle u-white u-shape-1"></div><a href="./" data-page-id="938218406" class="u-image u-logo u-opacity u-opacity-75 u-image-1" data-image-width="300" data-image-height="114">
+        <img src="images/QMS-Logo-RGB-Black1.svg" class="u-logo-image u-logo-image-1" title="Startseite" alt="QMS-Logo öffnet Startseite der Website">
+      </a><div class="custom-expanded u-list u-list-1">
+        <div class="u-repeater u-repeater-1">
+          <div class="u-container-style u-list-item u-repeater-item">
+            <div class="u-container-layout u-similar-container u-valign-top u-container-layout-1">
+              <h4 class="u-align-left u-text u-text-palette-5-dark-2 u-text-1">Verband</h4>
+              <p class="u-align-left u-text u-text-palette-5-dark-2 u-text-2">→ <a href="./" data-page-id="938218406" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-text-palette-5-dark-2 u-btn-1" title="Öffnet die Startseite">Startseite</a>
+                <br>→ <a href="Marktgestaltung.html" data-page-id="870524626" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-text-palette-5-dark-2 u-btn-2" title="Öffnet die Seite Marktmitgestaltung">Marktgestaltung</a>
+                <br>→ <a href="./#b-goals" data-page-id="938218406" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-btn-3" title="Öffnet Inhalte zum Thema: Was zeichnet den QMS aus?">Über den QMS</a>
+                <br>→ <a href="Netzwerk.html#c-people" data-page-id="10916355" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-text-palette-5-dark-2 u-btn-4" title="Öffnet die Beschreibung von QMS-Vorstand und Geschäftsführung">Vorstand &amp; Geschäftsführung</a>
+                <br>→ <a href="Netzwerk.html" data-page-id="10916355" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-text-palette-5-dark-2 u-btn-5" title="Öffnet die Seite Netzwerk">Netzwerk</a>
+                <br>
+              </p>
+            </div>
+          </div>
+          <div class="u-container-style u-list-item u-repeater-item">
+            <div class="u-container-layout u-similar-container u-valign-top u-container-layout-2">
+              <h4 class="u-align-left u-text u-text-palette-5-dark-2 u-text-3"> Mitgliedschaft</h4>
+              <p class="u-align-left u-text u-text-palette-5-dark-2 u-text-4"> → <a href="Mitgliedschaft.html" data-page-id="1556615370" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-btn-6" title="Öffnet die Seite Mitgliedschaft">Vorteile der Mitgliedschaft</a>
+                <br>→ <a href="Mitgliedschaft.html#d-modelle" data-page-id="1556615370" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-btn-7" title="Öffnet eine Übersicht der Mitgliedschaftsmodelle">Mitgliedschaftsmodelle</a>
+                <br>→ <a href="Mitgliedschaft.html#g-final-cta" data-page-id="1556615370" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-btn-8" title="Öffnet die Seite Mitgliedschaft">Jetzt Mitglied werden</a>
+                <br>
+              </p>
+            </div>
+          </div>
+          <div class="u-container-style u-list-item u-repeater-item">
+            <div class="u-container-layout u-similar-container u-valign-top u-container-layout-3">
+              <h4 class="u-align-left u-text u-text-palette-5-dark-2 u-text-5"><span class="u-text-palette-5-dark-1">Ser​vice</span>
+              </h4>
+              <p class="u-align-left u-text u-text-palette-5-dark-2 u-text-6"> → <a href="mailto:service@qms-standards.de?subject=QMS" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-grey-50 u-text-hover-palette-3-base u-btn-9" title="Öffnet einen E-Mail-Client">Kontakt</a>
+                <br>→ <a href="Impressum.html" data-page-id="262484666" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-text-palette-5-dark-1 u-btn-10" title="Öffnet die Seite Impressum">Impressum</a>
+                <br>→ <a href="Datenschutz.html" data-page-id="34124437" class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-3-base u-text-palette-5-dark-1 u-btn-11" title="Öffnet die Seite Datenschutz">Datenschutz</a>
+                <br>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div><div class="u-container-style u-group u-shape-rectangle u-group-1" data-href="Mitglieder-Newsletter.html" data-page-id="511530252" title="Mitglieder-Newsletter">
+        <div class="u-container-layout">
+          <div class="u-container-style u-group u-shape-rectangle u-group-2" data-href="Mitgliederzugang.html" data-page-id="89789400" title="Intranet">
+            <div class="u-container-layout">
+              <img class="u-image u-image-default u-preserve-proportions lazyload u-image-2" alt="Icon: Login" data-image-width="150" data-image-height="150" title="Mitgliederzugang" data-src="images/x-intranet.svg" loading="lazy">
+              <p class="u-text u-text-default u-text-palette-3-base u-text-7">
+                <a class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-1-base u-text-palette-3-base u-btn-12" href="Mitgliederzugang.html" data-page-id="89789400" title="Öffnet die Seite Zugang zum Intranet">QMS-Mitgliederzugang</a>
+              </p>
+            </div>
+          </div>
+          <div class="u-container-style u-group u-shape-rectangle u-group-3" data-href="Mitglieder-Newsletter.html" data-page-id="511530252" title="Mitglieder-Newsletter">
+            <div class="u-container-layout">
+              <img class="u-image u-image-default u-preserve-proportions lazyload u-image-3" alt="Icon: Newsletter" data-image-width="150" data-image-height="150" title="QMS-Newsletter" data-src="images/x-newsletter.svg" loading="lazy">
+              <p class="u-text u-text-default u-text-palette-3-base u-text-8">
+                <a class="u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-1-base u-text-palette-3-base u-btn-13" href="Mitglieder-Newsletter.html" data-page-id="511530252" title="Mehr über den QMS-Newsletter">QMS-Mitglieder-Newsletter</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div><p class="u-align-left u-text u-text-palette-5-dark-1 u-text-9">© QMS 2026 .&nbsp; Qualitätsring Medizinische Software​ e.V.</p></footer><span style="height: 64px; width: 64px; margin-left: 0px; margin-right: auto; margin-top: 0px; background-image: none; right: 20px; bottom: 20px; padding: 15px" class="u-back-to-top u-icon u-icon-circle u-opacity u-opacity-85 u-palette-1-base" data-href="#"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 551.13 551.13"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-1d98"></use></svg><svg class="u-svg-content" enable-background="new 0 0 551.13 551.13" viewBox="0 0 551.13 551.13" xmlns="http://www.w3.org/2000/svg" id="svg-1d98"><path d="m275.565 189.451 223.897 223.897h51.668l-275.565-275.565-275.565 275.565h51.668z"></path></svg></span>
+  
+</body></html>
