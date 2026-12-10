@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 94 94.2">
+  <!-- Generator: Adobe Illustrator 29.7.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 138)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2 {
+        stroke-width: 3px;
+      }
+
+      .st0, .st1, .st2, .st3 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st2 {
+        fill: none;
+      }
+
+      .st1 {
+        fill: #3a8a84;
+      }
+
+      .st2 {
+        stroke-linecap: round;
+      }
+
+      .st3 {
+        fill: #fff;
+      }
+
+      .pulse-group {
+        animation: puls 14.2s ease-in-out infinite;
+        animation-delay: 7s;
+      }
+
+      @keyframes puls {
+        0%, 16.9%, 33.8%, 50.7%, 100% {
+          transform: scale(1);
+        }
+        8.45%, 25.35%, 42.25% {
+          transform: scale(0.85);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-group {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <path class="st2" d="M52.9,69c-.2-1-.8-1.8-1.7-2.2-2.2-1.1-6.6-2.7-8.1-3.2h-.3v-1.8h.1c2.6-2.6,4.3-6.8,4-10.3-.2-2.5-1.4-4.5-3.4-5.8-1.3-.8-2.7-1.2-4.2-1.2-1.6,0-3,.4-4.3,1.2-2,1.3-3.1,3.3-3.4,5.8-.3,3.5,1.4,7.7,4,10.2h.1v1.8l-.4.2c-1.6.6-5.8,2-8,3.1-.9.4-1.5,1.2-1.6,2.2"/>
+
+  <circle class="st3" cx="68.6" cy="23.5" r="4.6"/>
+  <circle class="st3" cx="17.6" cy="30.6" r="4.6"/>
+  <circle class="st3" cx="66.3" cy="81.2" r="4.6"/>
+
+  <line class="st1" x1="54" y1="38.8" x2="67.4" y2="25.5"/>
+  <line class="st1" x1="24.5" y1="38.1" x2="19.4" y2="33"/>
+  <line class="st1" x1="65.8" y1="80.6" x2="54.1" y2="68.9"/>
+
+  <path class="st0" d="M20.3,73.2"/>
+  <line class="st2" x1="18.5" y1="52.9" x2="18.5" y2="53.9"/>
+  <path class="st2" d="M19.4,48.3c2.4-8.8,10.5-15.3,20.1-15.3s20.8,9.3,20.8,20.8-9.3,20.8-20.8,20.8-18.3-7-20.4-16.4"/>
+
+  <g id="Knoten-oben" class="pulse-group" style="transform-origin: 39.9px 32.2px;">
+    <line class="st2" x1="39.9" y1="22.1" x2="39.9" y2="32.2"/>
+    <circle class="st2" cx="40" cy="11.5" r="10"/>
+  </g>
+
+  <g id="Knoten-rechts" class="pulse-group" style="transform-origin: 60.3px 53.9px;">
+    <line class="st1" x1="60.3" y1="53.9" x2="73" y2="53.9"/>
+    <circle class="st2" cx="82.5" cy="53.8" r="10"/>
+  </g>
+
+  <g id="Knoten-unten-links" class="pulse-group" style="transform-origin: 24px 69.5px;">
+    <line class="st2" x1="20.7" y1="73.3" x2="24" y2="69.5"/>
+    <circle class="st2" cx="12.1" cy="81.7" r="10"/>
+  </g>
+</svg>

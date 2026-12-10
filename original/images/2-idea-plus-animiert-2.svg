@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 109.7 101">
+  <!-- Generator: Adobe Illustrator 29.7.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 138)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff;
+      }
+
+      .st1 {
+        fill: #ea591d;
+      }
+
+      /* Der Glühbirnenkörper (ein zusammenhängender Pfad wie im
+         Original) ist statisch und von Anfang an da.
+         Die 7 Strahlen blenden EINMALIG ein, in der Reihenfolge
+         unten-links -> links -> oben-links -> oben -> oben-rechts ->
+         rechts -> unten-rechts (der lange Bogen um die Birne herum),
+         mit 0,45s Versatz je Strahl.
+         Jeder Strahl "pulsiert" beim ersten Erscheinen bereits selbst:
+         50% -> großer Peak -> 88% -> 110% -> 96% -> 100% (abklingende
+         Federung), statt nur einmal sanft einzublenden.
+         Die Peak-Werte je Strahl wurden per Pixel-Kollisionstest
+         einzeln maximiert (Fläche so groß wie möglich genutzt, mit
+         kleinem Sicherheitsabstand zum realen Grenzwert):
+         orange_left/diag_SW/diag_SE/orange_right bis 175%,
+         diag_NW/diag_NE bis 160%, orange_top bis 155%
+         (dort ist am wenigsten Platz zur viewBox-Kante).
+         Kein Loop mehr - die Animation läuft einmal durch und bleibt
+         im sichtbaren Endzustand stehen. */
+      .ray-anim {
+        transform-box: view-box;
+        animation-name: rayPulseOnce;
+        animation-duration: 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: both;
+        animation-timing-function: ease-out;
+      }
+
+      .ray-1 { transform-origin: 31.65px 73.25px; animation-delay: 3.00s; --peak: 1.75; }
+      .ray-2 { transform-origin: 21.85px 49.6px;  animation-delay: 3.45s; --peak: 1.75; }
+      .ray-3 { transform-origin: 31.65px 26.15px; animation-delay: 3.90s; --peak: 1.6;  }
+      .ray-4 { transform-origin: 55.2px 16.35px;  animation-delay: 4.35s; --peak: 1.55; }
+      .ray-5 { transform-origin: 78.75px 26.15px; animation-delay: 4.80s; --peak: 1.6;  }
+      .ray-6 { transform-origin: 88.45px 49.6px;  animation-delay: 5.25s; --peak: 1.75; }
+      .ray-7 { transform-origin: 78.75px 73.25px; animation-delay: 5.70s; --peak: 1.75; }
+
+      @keyframes rayPulseOnce {
+        0% {
+          opacity: 0;
+          transform: scale(0.5);
+          animation-timing-function: cubic-bezier(0.22, 0.8, 0.32, 1.3);
+        }
+        18% {
+          opacity: 1;
+          transform: scale(var(--peak));
+          animation-timing-function: ease-in-out;
+        }
+        36% {
+          transform: scale(0.88);
+          animation-timing-function: ease-in-out;
+        }
+        54% {
+          transform: scale(1.1);
+          animation-timing-function: ease-in-out;
+        }
+        72% {
+          transform: scale(0.96);
+          animation-timing-function: ease-out;
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .ray-anim {
+          animation: none;
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Glühbirnenkörper (Body + Sockel + Kontur + Gewinde): statisch, immer sichtbar -->
+  <path class="st0" d="M76.8,48.7c0-6-2.4-11.4-6.3-15.3h0c-3.9-3.9-9.3-6.3-15.2-6.3s-11.4,2.4-15.3,6.3c-3.9,3.9-6.3,9.3-6.3,15.3s3.8,12.4,7.6,17.2c2.7,3.5,5.5,6.9,6.9,11.4h14.3c1.5-4.5,4.2-7.9,6.9-11.4,3.8-4.7,7.6-9.5,7.6-17.2h-.2ZM60.7,91.3h-11.1v2.2c.6.4,1.2.7,1.9.7h7.4c.7,0,1.3-.3,1.7-.7v-2.2h0ZM49,88.1h12.3v-2.2h-12.3v2.2ZM60.4,96.9c-.3,1.1-.9,2.1-1.8,2.8-1,.8-2.2,1.3-3.6,1.3s-2.6-.5-3.6-1.3c-.9-.7-1.5-1.7-1.8-2.9-.7-.3-1.4-.7-2-1.3h0c-1-1-1.6-2.3-1.6-3.8v-6c-1,0-2-.5-2.7-1.2s-1.2-1.7-1.2-2.8.5-2.6,1.2-3.3c.4-.4,1-.8,1.6-1-1.4-3.7-3.8-6.7-6.2-9.7-4.1-5.2-8.2-10.4-8.2-19s2.8-12.9,7.2-17.4c4.5-4.4,10.6-7.2,17.4-7.2s12.9,2.7,17.3,7.1h0c4.5,4.5,7.2,10.7,7.2,17.5s-4.1,13.8-8.2,19c-2.4,3-4.8,6.1-6.2,9.7.6.2,1.1.5,1.6,1,.7.7,1.2,2.2,1.2,3.3s-.5,2.1-1.2,2.8h0c-.7.7-1.6,1.1-2.6,1.2v6c0,1.5-.6,2.8-1.6,3.8s-1.4,1.1-2.3,1.4h.2ZM64.1,80.2h-17.9c-.3,0-.5,0-.7.3-.2.2-.3,1-.3,1.2s0,.5.3.7.4.3.7.3h17.9c.3,0,.5,0,.7-.3h0c.2-.2.3-.5.3-.8s0-1.1-.3-1.2c-.2-.2-.5-.3-.7-.3h0Z"/>
+
+  <!-- 7 Strahlen, Reihenfolge unten-links -> ... -> unten-rechts -->
+  <g class="ray-anim ray-1">
+    <path class="st0" d="M32.9,69.9c.6-.6,1.5-.6,2.1,0s.6,1.5,0,2.1l-4.6,4.6c-.6.6-1.5.6-2.1,0s-.6-1.5,0-2.1c0,0,4.6-4.6,4.6-4.6Z"/>
+  </g>
+  <g class="ray-anim ray-2">
+    <path class="st1" d="M18.6,51.1c-.8,0-1.5-.7-1.5-1.5s.7-1.5,1.5-1.5h6.5c.8,0,1.5.7,1.5,1.5s-.7,1.5-1.5,1.5h-6.5Z"/>
+  </g>
+  <g class="ray-anim ray-3">
+    <path class="st0" d="M28.3,24.9c-.6-.6-.6-1.5,0-2.1.6-.6,1.5-.6,2.1,0l4.6,4.6c.6.6.6,1.5,0,2.1s-1.5.6-2.1,0c0,0-4.6-4.6-4.6-4.6Z"/>
+  </g>
+  <g class="ray-anim ray-4">
+    <path class="st1" d="M53.7,13.1c0-.8.7-1.5,1.5-1.5s1.5.7,1.5,1.5v6.5c0,.8-.7,1.5-1.5,1.5s-1.5-.7-1.5-1.5v-6.5Z"/>
+  </g>
+  <g class="ray-anim ray-5">
+    <path class="st0" d="M80,22.8c.6-.6,1.5-.6,2.1,0s.6,1.5,0,2.1l-4.6,4.6c-.6.6-1.5.6-2.1,0s-.6-1.5,0-2.1c0,0,4.6-4.6,4.6-4.6Z"/>
+  </g>
+  <g class="ray-anim ray-6">
+    <path class="st1" d="M85.2,51.1c-.8,0-1.5-.7-1.5-1.5s.7-1.5,1.5-1.5h6.5c.8,0,1.5.7,1.5,1.5s-.7,1.5-1.5,1.5h-6.5Z"/>
+  </g>
+  <g class="ray-anim ray-7">
+    <path class="st0" d="M75.4,72c-.6-.6-.6-1.5,0-2.1s1.5-.6,2.1,0l4.6,4.6c.6.6.6,1.5,0,2.1s-1.5.6-2.1,0l-4.6-4.6Z"/>
+  </g>
+</svg>

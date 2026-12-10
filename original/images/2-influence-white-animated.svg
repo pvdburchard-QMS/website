@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 94 94.2">
+  <!-- Animierte Version: Zyklus = 27.4s, endlos wiederholend
+       0-4s   : Ausgangszustand, alles sichtbar
+       4-4.5s : die 4 Linien blenden aus
+       5-7.4s : Linien werden Zeile fuer Zeile wie mit einer Schreibmaschine eingeblendet
+       7.4-27.4s : Endzustand haelt (20s), dann Wiederholung -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .st1 {
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+
+  <path class="st1" d="M69.1,74.2v9.3c0,4-3.2,7.2-7.2,7.2H12.7c-4,0-7.2-3.2-7.2-7.2V10c0-4,3.2-7.2,7.2-7.2h49.2c4,0,7.2,3.2,7.2,7.2v27.6"/>
+
+  <line class="st1" x1="17.4" y1="20.4" x2="58.3" y2="20.4" stroke-dasharray="40.9" stroke-dashoffset="0">
+    <animate attributeName="opacity"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.145985;0.164234;0.181982;0.182482;1"
+      values="1;1;0;0;1;1"/>
+    <animate attributeName="stroke-dashoffset"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.163734;0.164234;0.182482;0.204380;1"
+      values="0;0;40.9;40.9;0;0"/>
+  </line>
+
+  <line class="st1" x1="17.4" y1="35.4" x2="58.3" y2="35.4" stroke-dasharray="40.9" stroke-dashoffset="0">
+    <animate attributeName="opacity"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.145985;0.164234;0.203880;0.204380;1"
+      values="1;1;0;0;1;1"/>
+    <animate attributeName="stroke-dashoffset"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.163734;0.164234;0.204380;0.226277;1"
+      values="0;0;40.9;40.9;0;0"/>
+  </line>
+
+  <line class="st1" x1="17.4" y1="50.7" x2="48.5" y2="50.7" stroke-dasharray="31.1" stroke-dashoffset="0">
+    <animate attributeName="opacity"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.145985;0.164234;0.225777;0.226277;1"
+      values="1;1;0;0;1;1"/>
+    <animate attributeName="stroke-dashoffset"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.163734;0.164234;0.226277;0.248175;1"
+      values="0;0;31.1;31.1;0;0"/>
+  </line>
+
+  <line class="st1" x1="16.7" y1="66.4" x2="36.4" y2="66.4" stroke-dasharray="19.7" stroke-dashoffset="0">
+    <animate attributeName="opacity"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.145985;0.164234;0.247675;0.248175;1"
+      values="1;1;0;0;1;1"/>
+    <animate attributeName="stroke-dashoffset"
+      calcMode="linear"
+      dur="27.4s" begin="0s" repeatCount="indefinite"
+      keyTimes="0;0.163734;0.164234;0.248175;0.270073;1"
+      values="0;0;19.7;19.7;0;0"/>
+  </line>
+
+  <g>
+    <path class="st0" d="M48.8,74.9s5.3-13.7,7.8-16l20.8-19.9c2.5-2.4,6.4-2.3,8.8.2h0c2.4,2.5,2.3,6.4-.2,8.8l-20.8,19.9c-2.5,2.4-16.4,7-16.4,7Z"/>
+    <line class="st0" x1="74.5" y1="41.8" x2="83.1" y2="50.8"/>
+  </g>
+</svg>

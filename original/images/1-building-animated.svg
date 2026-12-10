@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 94 94.2">
+  <!-- Generator: Adobe Illustrator 29.7.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 138) -->
+  <!--
+    Animation-Ablauf (Zyklus = 25.1s, einmaliger Start-Delay = 3s):
+      0.0s          : Ausgangszustand, alle 9 Boxen sichtbar
+      3.0s (Delay)  : Start der Animation
+      3.0s - 4.0s   : die oberen sechs Boxen (mittlere + obere Zeile) blenden aus
+      4.0s - 5.1s   : die sechs Boxen blenden nacheinander wieder ein
+                      Reihenfolge: mitte-links, mitte-mitte, mitte-rechts,
+                                   oben-links, oben-mitte, oben-rechts
+      5.1s - 25.1s  : voller Zustand haelt 20s
+      danach        : Zyklus wiederholt sich endlos (kein erneuter Delay)
+  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3 {
+        fill: none;
+      }
+
+      .st1 {
+        stroke: #ea591d;
+      }
+
+      .st1, .st2, .st3 {
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .st2 {
+        stroke: #3a8a84;
+      }
+
+      .st3 {
+        stroke: #1e2626;
+      }
+
+      /* alle sechs oberen Boxen: gemeinsames Ausblenden 3s-4s (=0%-3.98%),
+         danach individuell zeitversetztes Einblenden */
+      #mid-left, #mid-mid, #mid-right, #top-left, #top-mid, #top-right {
+        animation-duration: 25.1s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-delay: 3s;
+        animation-fill-mode: both;
+      }
+
+      #mid-left   { animation-name: fade-mid-left; }
+      #mid-mid    { animation-name: fade-mid-mid; }
+      #mid-right  { animation-name: fade-mid-right; }
+      #top-left   { animation-name: fade-top-left; }
+      #top-mid    { animation-name: fade-top-mid; }
+      #top-right  { animation-name: fade-top-right; }
+
+      @keyframes fade-mid-left {
+        0%      { opacity: 1; }
+        3.98%   { opacity: 0; }
+        3.98%   { opacity: 0; }
+        6.37%   { opacity: 1; }
+        100%    { opacity: 1; }
+      }
+      @keyframes fade-mid-mid {
+        0%      { opacity: 1; }
+        3.98%   { opacity: 0; }
+        6.77%   { opacity: 0; }
+        9.16%   { opacity: 1; }
+        100%    { opacity: 1; }
+      }
+      @keyframes fade-mid-right {
+        0%      { opacity: 1; }
+        3.98%   { opacity: 0; }
+        9.56%   { opacity: 0; }
+        11.95%  { opacity: 1; }
+        100%    { opacity: 1; }
+      }
+      @keyframes fade-top-left {
+        0%      { opacity: 1; }
+        3.98%   { opacity: 0; }
+        12.35%  { opacity: 0; }
+        14.74%  { opacity: 1; }
+        100%    { opacity: 1; }
+      }
+      @keyframes fade-top-mid {
+        0%      { opacity: 1; }
+        3.98%   { opacity: 0; }
+        15.14%  { opacity: 0; }
+        17.53%  { opacity: 1; }
+        100%    { opacity: 1; }
+      }
+      @keyframes fade-top-right {
+        0%      { opacity: 1; }
+        3.98%   { opacity: 0; }
+        17.93%  { opacity: 0; }
+        20.32%  { opacity: 1; }
+        100%    { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect class="st0" width="94" height="94"/>
+  <g>
+    <!-- untere Zeile: bleibt immer sichtbar -->
+    <path id="bottom-left" class="st3" d="M25.4,86.3c0,2-1.6,3.6-3.6,3.6H7.3c-2,0-3.6-1.6-3.6-3.6v-14.5c0-2,1.6-3.6,3.6-3.6h14.5c2,0,3.6,1.6,3.6,3.6v14.5Z"/>
+    <path id="bottom-mid" class="st2" d="M54.5,86.3c0,2-1.6,3.6-3.6,3.6h-14.5c-2,0-3.6-1.6-3.6-3.6v-14.5c0-2,1.6-3.6,3.6-3.6h14.5c2,0,3.6,1.6,3.6,3.6v14.5Z"/>
+    <path id="bottom-right" class="st2" d="M83.5,86.3c0,2-1.6,3.6-3.6,3.6h-14.5c-2,0-3.6-1.6-3.6-3.6v-14.5c0-2,1.6-3.6,3.6-3.6h14.5c2,0,3.6,1.6,3.6,3.6v14.5Z"/>
+
+    <!-- mittlere Zeile: gehoert zu den "oberen sechs" Boxen -->
+    <path id="mid-left" class="st2" d="M25.4,57.2c0,2-1.6,3.6-3.6,3.6H7.3c-2,0-3.6-1.6-3.6-3.6v-14.5c0-2,1.6-3.6,3.6-3.6h14.5c2,0,3.6,1.6,3.6,3.6v14.5Z"/>
+    <path id="mid-mid" class="st3" d="M54.5,57.2c0,2-1.6,3.6-3.6,3.6h-14.5c-2,0-3.6-1.6-3.6-3.6v-14.5c0-2,1.6-3.6,3.6-3.6h14.5c2,0,3.6,1.6,3.6,3.6v14.5Z"/>
+    <path id="mid-right" class="st3" d="M73.7,62.8c-1.8.8-4-.1-4.7-2l-5.6-13.4c-.8-1.8.1-4,2-4.7l13.4-5.6c1.8-.8,4,.1,4.7,2l5.6,13.4c.8,1.8-.1,4-2,4.7l-13.4,5.6Z"/>
+
+    <!-- obere Zeile: gehoert zu den "oberen sechs" Boxen -->
+    <path id="top-left" class="st3" d="M25.4,28.2c0,2-1.6,3.6-3.6,3.6H7.3c-2,0-3.6-1.6-3.6-3.6v-14.5c0-2,1.6-3.6,3.6-3.6h14.5c2,0,3.6,1.6,3.6,3.6v14.5Z"/>
+    <path id="top-mid" class="st3" d="M50.9,31.8c-.8,1.8-2.9,2.7-4.7,2l-13.4-5.6c-1.8-.8-2.7-2.9-2-4.7l5.6-13.4c.8-1.8,2.9-2.7,4.7-2l13.4,5.6c1.8.8,2.7,2.9,2,4.7l-5.6,13.4Z"/>
+    <path id="top-right" class="st1" d="M89.7,14.1c1.4,1.4,1.4,3.7,0,5.1l-10.3,10.3c-1.4,1.4-3.7,1.4-5.1,0l-10.3-10.3c-1.4-1.4-1.4-3.7,0-5.1l10.3-10.3c1.4-1.4,3.7-1.4,5.1,0l10.3,10.3Z"/>
+  </g>
+</svg>

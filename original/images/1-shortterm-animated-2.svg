@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 94 94.2">
+  <!-- Generator: Adobe Illustrator 29.7.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 138)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke-linejoin: round;
+      }
+
+      .st0, .st1, .st2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+
+      .st0, .st2 {
+        stroke: #3a8a84;
+      }
+
+      .st1 {
+        stroke: #1e2626;
+      }
+
+      .st1, .st2 {
+        stroke-miterlimit: 10;
+      }
+
+      /* --- Hop-Animation: Uhr-Icon (schwarze Elemente + grüne Zeiger) hüpft einmal sanft nach oben ---
+         Gleiches Timing/Easing wie beim Membership-Icon (durchgehende ease-in-out-Kurve, kein harter Sprung).
+         Hop-Höhe auf -5px begrenzt: Der oberste Punkt der Uhr (Linie bei y=7,8, visuell ab y≈6,3 durch die
+         3px-Strichbreite) bleibt damit bei ca. y=1,3 - innerhalb des Bildrahmens (viewBox 0 0 94 94.2),
+         alle Elemente bleiben sichtbar.
+         Ablauf: 1 Hüpfer (1s) -> 7s Pause -> Wiederholung (Endlosschleife). Gesamtzyklus: 8s. */
+      #clock-icon {
+        animation: hop 8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+      }
+
+      @keyframes hop {
+        0%, 12.5%, 100% {
+          transform: translateY(0);
+        }
+        6.25% {
+          transform: translateY(-5px);
+        }
+      }
+    </style>
+  </defs>
+  <line class="st2" x1="8.8" y1="28.6" x2="21.1" y2="28.6"/>
+  <line class="st2" x1="5" y1="40.8" x2="17.2" y2="40.8"/>
+  <line class="st2" x1="2.8" y1="53.2" x2="15" y2="53.2"/>
+  <line class="st2" x1="4.6" y1="65.5" x2="16.9" y2="65.5"/>
+  <line class="st2" x1="8.8" y1="77.9" x2="21" y2="77.9"/>
+  <g id="clock-icon">
+    <line class="st1" x1="44" y1="7.8" x2="69.5" y2="7.8"/>
+    <line class="st1" x1="50" y1="8" x2="50" y2="20.1"/>
+    <line class="st1" x1="63.2" y1="8" x2="63.2" y2="20.1"/>
+    <circle class="st1" cx="56.6" cy="53.7" r="33.6"/>
+    <polyline class="st0" points="56.3 33.2 56.3 57.2 70.7 57.2"/>
+  </g>
+</svg>

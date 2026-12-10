@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 35 35">
+  <!-- Generator: Adobe Illustrator 29.7.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 138)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#QMS-Orange_Gradiant3);
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5 {
+        fill-opacity: .9;
+      }
+
+      .st1 {
+        fill: url(#QMS-Orange_Gradiant1);
+      }
+
+      .st2 {
+        fill: url(#QMS-Orange_Gradiant2);
+      }
+
+      .st3 {
+        fill: url(#QMS-Orange_Gradiant5);
+      }
+
+      .st4 {
+        fill: url(#QMS-Orange_Gradiant4);
+      }
+
+      .st5 {
+        fill: url(#QMS-Orange_Gradiant);
+      }
+    </style>
+    <linearGradient id="QMS-Orange_Gradiant" data-name="QMS-Orange Gradiant" x1="-12.9" y1="9.7" x2="28.5" y2="51.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ea591d"/>
+      <stop offset=".2" stop-color="#eb541a"/>
+      <stop offset=".4" stop-color="#ef4813"/>
+      <stop offset=".5" stop-color="#f73407"/>
+      <stop offset=".6" stop-color="#fc2800"/>
+      <stop offset=".7" stop-color="#d42100"/>
+      <stop offset=".8" stop-color="#8f1600"/>
+      <stop offset=".8" stop-color="#580d00"/>
+      <stop offset=".9" stop-color="#300700"/>
+      <stop offset="1" stop-color="#170300"/>
+      <stop offset="1" stop-color="#0f0200"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="QMS-Orange_Gradiant1" data-name="QMS-Orange Gradiant" x1="7.8" y1="-11" x2="49.2" y2="30.4" xlink:href="#QMS-Orange_Gradiant"/>
+    <linearGradient id="QMS-Orange_Gradiant2" data-name="QMS-Orange Gradiant" x1="2.6" y1="-5.7" x2="43.9" y2="35.6" xlink:href="#QMS-Orange_Gradiant"/>
+    <linearGradient id="QMS-Orange_Gradiant3" data-name="QMS-Orange Gradiant" x1="-10.6" y1="7.4" x2="30.8" y2="48.7" xlink:href="#QMS-Orange_Gradiant"/>
+    <linearGradient id="QMS-Orange_Gradiant4" data-name="QMS-Orange Gradiant" x1="3.1" y1="-6.3" x2="44.4" y2="35.1" xlink:href="#QMS-Orange_Gradiant"/>
+    <linearGradient id="QMS-Orange_Gradiant5" data-name="QMS-Orange Gradiant" x1="-4.9" y1="1.7" x2="36.5" y2="43.1" xlink:href="#QMS-Orange_Gradiant"/>
+  </defs>
+  <path class="st5" d="M1,12.8v21.1c0,.3,0,.6.2.9l12.8-9.2L1,12.8Z"/>
+  <path class="st1" d="M33.7,11.5l-3.5-3.8v7.2l3.5-3.5Z"/>
+  <path class="st2" d="M33.8,34.8c.1-.2.2-.5.2-.9V12.8l-13,12.8,12.8,9.2Z"/>
+  <path class="st0" d="M17.5,24.5l-15.2,10.9h30.4l-15.2-10.9Z"/>
+  <path class="st4" d="M14.9,24.9l2.3-1.6c.2-.1.4-.1.5,0l2.3,1.6,9.1-8.9V1c0-.8-.6-1.5-1.3-1.5H7c-.6,0-1.2.6-1.2,1.4v15.1l9.1,8.9ZM22.3,15h-9.7c-.3,0-.5-.3-.5-.6s.2-.6.5-.6h9.7c.3,0,.5.3.5.6s-.2.6-.5.6ZM9,3.1h17c.3,0,.5.3.5.6s-.2.6-.5.6H9c-.3,0-.5-.3-.5-.6,0-.3.2-.6.5-.6ZM9,6.7h17c.3,0,.5.3.5.6s-.2.6-.5.6H9c-.3,0-.5-.3-.5-.6,0-.3.2-.6.5-.6ZM9,10.2h17c.3,0,.5.3.5.6s-.2.6-.5.6H9c-.3,0-.5-.3-.5-.6,0-.3.2-.6.5-.6Z"/>
+  <path class="st3" d="M4.8,7.8l-3.5,3.8,3.5,3.5v-7.2Z"/>
+</svg>

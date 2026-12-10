@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 94 94.2">
+  <!-- Generator: Adobe Illustrator 29.7.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 138)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #1e2626;
+      }
+
+      .st0, .st1 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .st1 {
+        stroke: #3a8a84;
+      }
+
+      /* Die drei Kopf-Silhouetten (st0) sind statisch und immer
+         sichtbar.
+         Ausgangszustand = Endzustand: alle drei Sterne (st1) sind
+         von Anfang an voll sichtbar (scale 1, opacity 1) und bleiben
+         12s unverändert stehen. Erst dann beginnt der erste
+         Animationszyklus: jeder Stern verschwindet kurz (Dip auf
+         unsichtbar/50%) und blendet direkt wieder vergrößernd ein
+         (Peak 110%, Einpendeln bei 100%) - nacheinander links -> Mitte
+         -> rechts, mit ca. 0,7s Versatz. Danach 7s Pause im
+         Endzustand (= Ausgangszustand), dann wiederholt sich der
+         Zyklus endlos - kein harter Sprung, da Start- und Endwert
+         der Keyframes identisch sind.
+         Peak-Scale 110% wurde per Pixel-Kollisionstest je Stern
+         geprüft: keine Berührung mit den Köpfen, keine Überschneidung
+         der Sterne untereinander, kein Anschneiden am viewBox-Rand. */
+      .star-anim {
+        transform-box: view-box;
+        animation-name: starPulse;
+        animation-duration: 7.65s;
+        animation-iteration-count: infinite;
+        animation-fill-mode: backwards;
+        animation-timing-function: ease;
+      }
+
+      .star-left {
+        transform-origin: 20.75px 67.3px;
+        animation-delay: 12s;
+      }
+
+      .star-mid {
+        transform-origin: 49.1px 79.2px;
+        animation-delay: 12.7s;
+      }
+
+      .star-right {
+        transform-origin: 76.75px 67.3px;
+        animation-delay: 13.4s;
+      }
+
+      @keyframes starPulse {
+        0% {
+          opacity: 1;
+          transform: scale(1);
+          animation-timing-function: ease-in;
+        }
+        1.96% {
+          opacity: 0;
+          transform: scale(0.5);
+          animation-timing-function: cubic-bezier(0.34, 1.15, 0.64, 1);
+        }
+        5.88% {
+          opacity: 1;
+          transform: scale(1.1);
+          animation-timing-function: ease-in-out;
+        }
+        8.5% {
+          opacity: 1;
+          transform: scale(1);
+          animation-timing-function: linear;
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .star-anim {
+          animation: none;
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M36.1,54.3s0-5.1-.6-8.2c-.2-1.1-.9-2-1.9-2.5-2.5-1.3-7.5-3-9.2-3.6h-.3v-2h.2c3-3,4.8-7.7,4.5-11.7-.3-2.8-1.6-5.1-3.8-6.6-1.4-.9-3.1-1.4-4.8-1.4s-3.4.4-4.9,1.4c-2.2,1.5-3.5,3.7-3.8,6.6-.3,3.9,1.5,8.7,4.5,11.5h.1v2l-.5.2c-1.8.6-6.5,2.3-9,3.5-1,.5-1.7,1.4-1.9,2.5-.4,2.4-.5,6-.6,7.5v.8"/>
+  <path class="st0" d="M62.2,41.7s0-5.1-.6-8.2c-.2-1.1-.9-2-1.9-2.5-2.5-1.3-7.5-3-9.2-3.6h-.3v-2h.2c3-3,4.8-7.7,4.5-11.7-.3-2.8-1.6-5.1-3.8-6.6-1.4-.9-3.1-1.4-4.8-1.4s-3.4.4-4.9,1.4c-2.2,1.5-3.5,3.7-3.8,6.6-.3,3.9,1.5,8.7,4.5,11.5h0v2l-.5.2c-1.8.6-6.5,2.3-9,3.5-1,.5-1.7,1.4-1.9,2.5-.4,2.4-.5,6-.6,7.5v.8"/>
+  <path class="st0" d="M89.2,54.6s0-5.1-.6-8.2c-.2-1.1-.9-2-1.9-2.5-2.5-1.3-7.5-3-9.2-3.6h-.3v-2h.2c3-3,4.8-7.7,4.5-11.7-.3-2.8-1.6-5.1-3.8-6.6-1.4-.9-3.1-1.4-4.8-1.4s-3.4.4-4.9,1.4c-2.2,1.5-3.5,3.7-3.8,6.6-.3,3.9,1.5,8.7,4.5,11.5h0v2l-.5.2c-1.8.6-6.5,2.3-9,3.5-1,.5-1.7,1.4-1.9,2.5-.4,2.4-.5,6-.6,7.5v.8"/>
+  <g class="star-anim star-left">
+    <polygon class="st1" points="20.8 57.5 24.4 63.4 31 65 26.6 70.2 27.1 77.1 20.8 74.5 14.4 77.1 14.9 70.2 10.5 65 17.2 63.4 20.8 57.5"/>
+  </g>
+  <g class="star-anim star-right">
+    <polygon class="st1" points="76.8 57.5 80.4 63.4 87 65 82.6 70.2 83.1 77.1 76.8 74.5 70.4 77.1 70.9 70.2 66.5 65 73.2 63.4 76.8 57.5"/>
+  </g>
+  <g class="star-anim star-mid">
+    <polygon class="st1" points="49.1 69.4 52.7 75.3 59.4 76.9 54.9 82.1 55.5 89 49.1 86.4 42.8 89 43.3 82.1 38.8 76.9 45.5 75.3 49.1 69.4"/>
+  </g>
+</svg>
