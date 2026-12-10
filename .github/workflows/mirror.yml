@@ -38,6 +38,12 @@ jobs:
                https://www.qms-standards.de/Datenschutz.html \
                https://www.qms-standards.de/Mitgliederzugang.html \
                https://www.qms-standards.de/Mitglieder-Newsletter.html || true
+          # Bilder, PDFs und Schriften nachladen, die nur in data-Attributen,
+          # srcset oder Skripten stehen und von wget nicht erkannt werden
+          grep -ohE '(images|files|fonts)/[^"'"'"' )>&?#]+' $(find . -name '*.html' -o -name '*.css' -o -name '*.js') \
+            | sort -u | while read -r p; do
+              [ -f "$p" ] || wget --no-verbose --tries=3 -x -nH "https://www.qms-standards.de/$p" || echo "FEHLT: $p"
+            done
           find . -type f | sort
 
       - name: Kopie ins Repo übernehmen
