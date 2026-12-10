@@ -1,0 +1,232 @@
+# Mitglieder des QMS
+#
+# Diese Datei ist die einzige Stelle, an der Mitglieder gepflegt werden.
+# Daraus werden automatisch die Logo-Galerie auf "Netzwerk" und die
+# Mitgliederliste erzeugt. Die Reihenfolge hier ist egal: Die Website
+# sortiert alphabetisch nach "name".
+#
+# Neues Unternehmen / neue Organisation:
+#   - name: Beispiel GmbH
+#     logo: Logo-Beispiel.png      # Datei in site/images/ ablegen
+#
+# Optional: logo_netzwerk: andere Logo-Datei nur für die Netzwerk-Seite
+#
+# Neue Einzelperson:
+#   - name: Nachname, Vorname
+#     zusatz: Ehrenmitglied       # optional
+#
+# Ausgetretene Mitglieder: Eintrag einfach löschen.
+
+unternehmen:
+- name: akquinet
+  logo: Logo_akquinet.png
+- name: amedes
+  logo: amedes.png
+- name: Anteleope
+  logo: Logo-Anteleope-b.jpg
+- name: APW Wiegand
+  logo: Logo_APW-Wiegand.jpg
+- name: AQUA-Institut
+  logo: Logo-Aqua.png
+- name: Arvato Systems
+  logo: ARVATO-SYSTEMS_Logo_Horizontal_Original_RGB.jpg
+  logo_netzwerk: Logo-ARVATO.jpg
+- name: AK
+  logo: Logo-AK-Logo-zentriert-ohne-Claim-2500px.png
+- name: auxilium
+  logo: Logo_auxilium-logo-rgb_transparent.png
+- name: cardassist
+  logo: Logo_cardassist-768x199.png
+- name: boso
+  logo: Logo-boso-2026.svg
+- name: CGM CompuGroup Medical
+  logo: Logo_CGM-CompuGroup-Medical.png
+- name: Clinisys
+  logo: Logo_clinisys.png
+  logo_netzwerk: Logo-clinisys.png
+- name: customed
+  logo: Logo-customed.jpg
+- name: Dampsoft
+  logo: ds_40-jahre-logo_rgb_web.svg
+  logo_netzwerk: Logo_Dampsoft.png
+- name: Data-AL
+  logo: Logo_Data-AL.png
+  logo_netzwerk: Logo-Data-AL.png
+- name: datenstrom
+  logo: Logo-datenstrom-768x191.png
+- name: Dedalus Labor
+  logo: Dedalus-Labor-Logo.svg
+- name: Dens
+  logo: Logo-Dens-b.jpg
+- name: DGN
+  logo: Logo-DGN.png
+- name: DocsInClouds
+  logo: Logo_DocsinClouds_Logo-150x114.png
+- name: Doctolib
+  logo: Logo-Doctolib-1.png
+- name: Dorner
+  logo: Logo-dorner_a_genii_company_red_gray_rgb.png
+- name: Dr. Flex
+  logo: Dr-Flex.jpg
+- name: Duria
+  logo: Logo-Duria-Logo1.svg
+- name: ehex
+  logo: Logo-ehex.png
+- name: epikur
+  logo: epikur_logo.png
+- name: ergosoft
+  logo: Logo-ergosoftLogoR.png
+- name: Examion
+  logo: Logo_Examion.gif
+- name: Fleischhacker
+  logo: Fleischhacker-2.jpg
+- name: Frey
+  logo: Logo-Frey-b.jpg
+- name: GEVKO
+  logo: Logo-gevko.png
+- name: gmc
+  logo: Logo-gmc.jpg
+- name: HÄVG
+  logo: HAVG3.png
+- name: IMEDAC
+  logo: Logo-IMEDAC.jpg
+  logo_netzwerk: Logo_IMEDAC.jpg
+- name: INDAMED
+  logo: Logo_INDAMED.jpg
+- name: iPro
+  logo: Logo-Ipro.jpg
+- name: itech
+  logo: Logo-itech-b.png
+  logo_netzwerk: Logo_itech.png
+- name: IVP
+  logo: Logo-IVP_Logo.png
+- name: Jaeger
+  logo: Jaeger-neu.jpg
+- name: KBV
+  logo: KBV.jpg
+- name: KfH
+  logo: Logo-kfh.jpg
+- name: KV Baden-Württemberg
+  logo: KVBW.jpg
+  logo_netzwerk: Logo-kvbw.jpg
+- name: KV Bayerns
+  logo: Logo_KVBayern.jpg
+- name: KV Berlin
+  logo: Logo-KVBerlin.png
+- name: KV Bremen
+  logo: Logo-kv-bremen.jpg
+- name: KV Niedersachsen
+  logo: Logo_KVNiedersachsen.gif
+- name: KV Nordrhein
+  logo: Logo-kvno1.jpg
+- name: KV Rheinland-Pfalz
+  logo: Logo_KV_RLP.png
+- name: KV Saarland
+  logo: Logo-LV-Saarland.png
+  logo_netzwerk: Logo-KV-Saarland_Logo.png
+- name: KV Westfalen-Lippe
+  logo: Logo_KVWL.png
+- name: kv.digital
+  logo: Logo_kvdigital.png
+- name: KZV Nordrhein
+  logo: Logo_KZVNR.png
+- name: Labkom
+  logo: Logo-Labkom.jpg
+- name: LabLions
+  logo: Logo-Lablions-1.png
+- name: Limbach Gruppe
+  logo: Logo-LimbachGruppe.png
+- name: März
+  logo: Logo-maerz-b1.png
+- name: Medat
+  logo: Logo-Medat.gif
+- name: medatixx
+  logo: Logo-medatixx1.jpg
+- name: MEDIVERBUND
+  logo: Logo-Mediverbund.png
+- name: Mediaform
+  logo: Logo-Mediaform_Logo.png
+- name: medical future
+  logo: Logo-medical_future-1.png
+- name: mediDOK
+  logo: Logo-mediDOK-300x94.png
+- name: Medset
+  logo: Logo-Medset.jpg
+  logo_netzwerk: Logo-Medset1.jpg
+- name: Medvision
+  logo: Logo-Medvision.jpg
+- name: Medys
+  logo: Logo-Medys.png
+- name: Padline
+  logo: Logo-Padline.jpg
+- name: Projodis
+  logo: Logo-ProjodisNeu.png
+- name: Psyprax
+  logo: Logo-Psyprax_neu.jpeg
+- name: PVS Baden-Württemberg
+  logo: Logo-PVS-BW.jpg
+- name: RED Medical
+  logo: Logo-RED_Logo1.png
+  logo_netzwerk: Logo-RED_Logo2.png
+- name: rhadar
+  logo: Logo_rhadarL.png
+- name: Rise
+  logo: Logo-Rise1.jpg
+- name: Schiller
+  logo: Logo-Schiller.jpg
+- name: Shop Apotheke
+  logo: Logo-Shop-Apotheke.svg
+- name: soITbe
+  logo: Logo-soITbe-768x331.png
+  logo_netzwerk: Logo-soITbe_Transparent.png
+- name: solutio
+  logo: Logo-solutio.png
+- name: SHG
+  logo: Logo-shg_primary_2-line_no-tagline_rgb_fulcol.svg
+- name: Spiost
+  logo: Logo-Spiost1.webp
+- name: SysTeK
+  logo: Logo-SysTeK.png
+- name: T2med
+  logo: Logo-T2med-Logo_small-b.png
+- name: TechSpree
+  logo: Logo-TechSpreee-m0IwRnM_Lf-8421.webp
+- name: TV-Wartezimmer
+  logo: Logo-TV-Wartezimmer.jpg
+- name: UMG
+  logo: Logo-UMG.gif
+- name: Vidal MMI
+  logo: Logo-vidal-mmi-landscape.png
+  logo_netzwerk: Logo-vidal-mmi-logo.png
+- name: ViREQ
+  logo: Logo-ViREQLogo_ClaimGruAntra_622.png
+- name: Vistec
+  logo: Logo-Vistec_Logo.png
+- name: vitagroup
+  logo: Logo_Vitagroup-Health_Dialog_3_zeilig_pos_4C21.jpg
+- name: Vitalograph
+  logo: Logo-Vitalograph.jpg
+- name: Zi
+  logo: Logo-ZI_RGB_230303.jpg
+- name: zis
+  logo: Logo-zis2.png
+- name: zollsoft
+  logo: Logo-zollsoft_logo1.svg
+personen:
+- name: Antpöhler, Gottfried
+- name: Bock, Wolfgang
+- name: Bohrer, Karl-Josef
+- name: Buchwald, Andreas
+- name: Faleschini, Michael
+  zusatz: Ehrenmitglied
+- name: Hoen, Franz-Rudolf
+  zusatz: Ehrenmitglied
+- name: Kersting, Markus
+- name: Kipp, Dr. Jan (CMDI)
+- name: Langguth, Mark
+- name: Mohr, Gilbert
+  zusatz: Ehrenmitglied
+- name: Sigle, Jörg
+- name: Urnauer, Torsten
+- name: Vieth, Norbert
+- name: Wiegel, Dr. Bernhard (Geschäftsführer BDL)

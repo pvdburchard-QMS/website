@@ -1,0 +1,41 @@
+# Einmaliger Ablauf: holt das GDT-Starterpaket vom bisherigen
+# Entwicklungsserver ins Repo und veröffentlicht danach neu.
+# Kann anschließend gelöscht werden.
+name: GDT-Dateien einmalig ins Repo holen
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/gdt-dateien-holen.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Herunterladen
+        run: |
+          mkdir -p site/GDT
+          for u in https://www.q26dev.qms-standards.de/GDT/Starterpaket_GDT_3.5.zip \
+                   https://www.qms-standards.de/GDT/Starterpaket_GDT_3.5.zip; do
+            curl -fsSL --retry 3 -o site/GDT/Starterpaket_GDT_3.5.zip "$u" && echo "geladen von $u" && break
+          done
+          ls -l site/GDT
+          unzip -l site/GDT/Starterpaket_GDT_3.5.zip | tail -3
+      - name: Ins Repo übernehmen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/GDT
+          git diff --cached --quiet || (git commit -m "GDT-Starterpaket ins Repo übernommen" && git push)
+  veroeffentlichen:
+    needs: holen
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
