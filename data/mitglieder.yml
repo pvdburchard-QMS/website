@@ -82,8 +82,6 @@ unternehmen:
   logo: Fleischhacker-2.jpg
 - name: Frey
   logo: Logo-Frey-b.jpg
-- name: GEVKO
-  logo: Logo-gevko.png
 - name: gmc
   logo: Logo-gmc.jpg
 - name: HÄVG
@@ -212,6 +210,14 @@ unternehmen:
   logo: Logo-zis2.png
 - name: zollsoft
   logo: Logo-zollsoft_logo1.svg
+- name: BS Software Development
+  logo: Logo-BS-Software-Development.png
+- name: MEDIVISE Healthcare
+  logo: Logo-Medivise.png
+- name: opta data Gruppe
+  logo: Logo-optadata-Gruppe.png
+- name: samedi
+  logo: Logo-samedi.png
 personen:
 - name: Antpöhler, Gottfried
 - name: Bock, Wolfgang
