@@ -1,8 +1,9 @@
 # QMS-Website
 
 Quelltext der Website des QMS – Verband für Lösungsanbieter Ambulante Versorgung
-(www.qms-standards.de). Jede Änderung auf dem Branch `main` wird automatisch
-gebaut und über GitHub Pages veröffentlicht (Reiter **Actions** zeigt den Stand).
+(www.qms-standards.de). Veröffentlicht wird über den Ablauf **„Live-Website per FTP veröffentlichen“**
+(Reiter **Actions** → Ablauf wählen → **Run workflow**). Er baut die Seite und lädt
+sie per verschlüsseltem FTP auf den Webserver. Zugangsdaten liegen als Secrets im Repo.
 
 ## Aufbau
 
@@ -58,7 +59,9 @@ Fehlt ein Bild, bricht der Bau mit einer Meldung ab und die bisherige Website
 bleibt unverändert online.
 
 ## Hinweise
-- Keine Zugangsdaten, Passwörter oder internen Dokumente in dieses Repo legen –
-  es ist öffentlich.
+- Keine Zugangsdaten oder Passwörter in Dateien dieses Repos legen, nur in die
+  GitHub-Secrets.
+- Die `.htaccess` (Weiterleitungen, 404-Seite, Caching) liegt nur auf dem Server
+  und wird vom Veröffentlichen nicht verändert.
 - Das Mitglieder-Intranet (`login-intranet.qms-standards.de`) ist ein eigener
   Dienst und nicht Teil dieses Repos.
