@@ -7,6 +7,7 @@
 #
 # Neues Unternehmen / neue Organisation:
 #   - name: Beispiel GmbH
+#     website: https://www.beispiel.de   # optional, Logo wird dann verlinkt
 #     logo: Logo-Beispiel.png      # Datei in site/images/ ablegen
 #
 # Optional: logo_netzwerk: andere Logo-Datei nur für die Netzwerk-Seite
@@ -19,204 +20,298 @@
 
 unternehmen:
 - name: akquinet
+  website: https://www.akquinet.com
   logo: Logo_akquinet.png
 - name: amedes
+  website: https://www.amedes-group.com
   logo: amedes.png
-- name: Anteleope
+- name: Antelope Systems
+  website: https://www.antelope-systems.de
   logo: Logo-Anteleope-b.jpg
 - name: APW Wiegand
+  website: https://www.apw-wiegand.de
   logo: Logo_APW-Wiegand.jpg
 - name: AQUA-Institut
+  website: https://www.aqua-institut.de
   logo: Logo-Aqua.png
 - name: Arvato Systems
+  website: https://www.arvato-systems.de
   logo: ARVATO-SYSTEMS_Logo_Horizontal_Original_RGB.jpg
   logo_netzwerk: Logo-ARVATO.jpg
-- name: AK
+- name: arztkonsultation
+  website: https://www.arztkonsultation.de
   logo: Logo-AK-Logo-zentriert-ohne-Claim-2500px.png
-- name: auxilium
+- name: AUXILIUM
+  website: https://www.auxiliumgruppe.de
   logo: Logo_auxilium-logo-rgb_transparent.png
 - name: cardassist
+  website: https://www.cardassist.eu
   logo: Logo_cardassist-768x199.png
 - name: boso
+  website: https://www.boso.de
   logo: Logo-boso-2026.svg
 - name: CGM CompuGroup Medical
+  website: https://www.cgm.com/deu_de
   logo: Logo_CGM-CompuGroup-Medical.png
 - name: Clinisys
+  website: https://www.clinisys.com
   logo: Logo_clinisys.png
   logo_netzwerk: Logo-clinisys.png
-- name: customed
+- name: custo med
+  website: https://www.customed.de
   logo: Logo-customed.jpg
 - name: Dampsoft
+  website: https://www.dampsoft.de
   logo: ds_40-jahre-logo_rgb_web.svg
   logo_netzwerk: Logo_Dampsoft.png
 - name: Data-AL
+  website: https://www.data-al.de
   logo: Logo_Data-AL.png
   logo_netzwerk: Logo-Data-AL.png
 - name: datenstrom
+  website: https://www.datenstrom.net
   logo: Logo-datenstrom-768x191.png
 - name: Dedalus Labor
+  website: https://www.dedalus.com
   logo: Dedalus-Labor-Logo.svg
-- name: Dens
+- name: DENS
+  website: https://www.zahnarztsoftware.eu
   logo: Logo-Dens-b.jpg
-- name: DGN
+- name: DGN Deutsches Gesundheitsnetz
+  website: https://www.dgn.de
   logo: Logo-DGN.png
 - name: DocsInClouds
+  website: https://www.docsinclouds.com
   logo: Logo_DocsinClouds_Logo-150x114.png
 - name: Doctolib
+  website: https://www.doctolib.de
   logo: Logo-Doctolib-1.png
 - name: Dorner
+  website: https://www.dorner.de
   logo: Logo-dorner_a_genii_company_red_gray_rgb.png
 - name: Dr. Flex
+  website: https://www.dr-flex.de
   logo: Dr-Flex.jpg
 - name: Duria
+  website: https://www.duria.de
   logo: Logo-Duria-Logo1.svg
 - name: ehex
+  website: https://www.ehex.de
   logo: Logo-ehex.png
-- name: epikur
+- name: Epikur
+  website: https://www.epikur.de
   logo: epikur_logo.png
 - name: ergosoft
+  website: https://www.ergosoft.info
   logo: Logo-ergosoftLogoR.png
 - name: Examion
+  website: https://www.examion.com
   logo: Logo_Examion.gif
 - name: Fleischhacker
+  website: https://www.fleischhacker.biz
   logo: Fleischhacker-2.jpg
-- name: Frey
+- name: FREY ADV
+  website: https://www.frey.de
   logo: Logo-Frey-b.jpg
-- name: gmc
+- name: GMC Systems
+  website: https://www.gmc-systems.de
   logo: Logo-gmc.jpg
 - name: HÄVG
+  website: https://www.hzv.de
   logo: HAVG3.png
 - name: IMEDAC
+  website: https://www.imedac.de
   logo: Logo-IMEDAC.jpg
   logo_netzwerk: Logo_IMEDAC.jpg
 - name: INDAMED
+  website: https://www.indamed.de
   logo: Logo_INDAMED.jpg
-- name: iPro
+- name: Ipro
+  website: https://www.ipro.de
   logo: Logo-Ipro.jpg
 - name: itech
+  website: https://www.itech-gmbh.de
   logo: Logo-itech-b.png
   logo_netzwerk: Logo_itech.png
-- name: IVP
+- name: IVPNetworks
+  website: https://www.ivpnetworks.de
   logo: Logo-IVP_Logo.png
-- name: Jaeger
+- name: JAEGER
+  website: https://www.jaegerrdx.com
   logo: Jaeger-neu.jpg
 - name: KBV
+  website: https://www.kbv.de
   logo: KBV.jpg
 - name: KfH
+  website: https://www.kfh.de
   logo: Logo-kfh.jpg
 - name: KV Baden-Württemberg
+  website: https://www.kvbawue.de
   logo: KVBW.jpg
   logo_netzwerk: Logo-kvbw.jpg
 - name: KV Bayerns
+  website: https://www.kvb.de
   logo: Logo_KVBayern.jpg
 - name: KV Berlin
+  website: https://www.kvberlin.de
   logo: Logo-KVBerlin.png
 - name: KV Bremen
+  website: https://www.kvhb.de
   logo: Logo-kv-bremen.jpg
 - name: KV Niedersachsen
+  website: https://www.kvn.de
   logo: Logo_KVNiedersachsen.gif
 - name: KV Nordrhein
+  website: https://www.kvno.de
   logo: Logo-kvno1.jpg
 - name: KV Rheinland-Pfalz
+  website: https://www.kv-rlp.de
   logo: Logo_KV_RLP.png
 - name: KV Saarland
+  website: https://www.kvsaarland.de
   logo: Logo-LV-Saarland.png
   logo_netzwerk: Logo-KV-Saarland_Logo.png
 - name: KV Westfalen-Lippe
+  website: https://www.kvwl.de
   logo: Logo_KVWL.png
 - name: kv.digital
+  website: https://www.kv.digital
   logo: Logo_kvdigital.png
 - name: KZV Nordrhein
+  website: https://www.kzvnr.de
   logo: Logo_KZVNR.png
-- name: Labkom
+- name: LABKOM
+  website: https://www.labkom.de
   logo: Logo-Labkom.jpg
-- name: LabLions
+- name: LABLIONS
+  website: https://www.lablions.de
   logo: Logo-Lablions-1.png
 - name: Limbach Gruppe
+  website: https://www.limbachgruppe.com
   logo: Logo-LimbachGruppe.png
 - name: März
+  website: https://www.maerz-network.de
   logo: Logo-maerz-b1.png
 - name: Medat
+  website: https://www.medat.de
   logo: Logo-Medat.gif
 - name: medatixx
+  website: https://www.medatixx.de
   logo: Logo-medatixx1.jpg
 - name: MEDIVERBUND
+  website: https://www.medi-verbund.de
   logo: Logo-Mediverbund.png
 - name: Mediaform
+  website: https://www.mediaform.de
   logo: Logo-Mediaform_Logo.png
 - name: medical future
+  website: https://www.medicalfuture.org
   logo: Logo-medical_future-1.png
 - name: mediDOK
+  website: https://www.medidok.de
   logo: Logo-mediDOK-300x94.png
 - name: Medset
+  website: https://www.medset.com
   logo: Logo-Medset.jpg
   logo_netzwerk: Logo-Medset1.jpg
-- name: Medvision
+- name: medVISION
+  website: https://www.medvision.de
   logo: Logo-Medvision.jpg
-- name: Medys
+- name: MEDYS
+  website: https://www.medys.de
   logo: Logo-Medys.png
-- name: Padline
+- name: PADline
+  website: https://www.padline.de
   logo: Logo-Padline.jpg
 - name: Projodis
+  website: https://www.projodis.de
   logo: Logo-ProjodisNeu.png
 - name: Psyprax
+  website: https://www.psyprax.de
   logo: Logo-Psyprax_neu.jpeg
-- name: PVS Baden-Württemberg
+- name: PVS BW
+  website: https://www.pvs-bw.de
   logo: Logo-PVS-BW.jpg
 - name: RED Medical
+  website: https://www.redmedical.de
   logo: Logo-RED_Logo1.png
   logo_netzwerk: Logo-RED_Logo2.png
-- name: rhadar
+- name: Rhadar
+  website: https://www.rhadar.de
   logo: Logo_rhadarL.png
-- name: Rise
+- name: RISE
+  website: https://www.rise-world.com
   logo: Logo-Rise1.jpg
 - name: Schiller
+  website: https://www.schillermed.de
   logo: Logo-Schiller.jpg
 - name: Shop Apotheke
+  website: https://www.shop-apotheke.com
   logo: Logo-Shop-Apotheke.svg
 - name: soITbe
+  website: https://www.soitbe.de
   logo: Logo-soITbe-768x331.png
   logo_netzwerk: Logo-soITbe_Transparent.png
 - name: solutio
+  website: https://www.solutio.de
   logo: Logo-solutio.png
-- name: SHG
+- name: Sonic Healthcare Germany
+  website: https://www.sonichealthcare.de
   logo: Logo-shg_primary_2-line_no-tagline_rgb_fulcol.svg
-- name: Spiost
+- name: SpiOST
+  website: https://www.spiost.de
   logo: Logo-Spiost1.webp
-- name: SysTeK
+- name: SysTek
+  website: https://www.systek.de
   logo: Logo-SysTeK.png
 - name: T2med
+  website: https://www.t2med.de
   logo: Logo-T2med-Logo_small-b.png
-- name: TechSpree
+- name: tech@spree
+  website: https://www.spree.de
   logo: Logo-TechSpreee-m0IwRnM_Lf-8421.webp
 - name: TV-Wartezimmer
+  website: https://www.tv-wartezimmer.de
   logo: Logo-TV-Wartezimmer.jpg
-- name: UMG
+- name: Universitätsmedizin Göttingen
+  website: https://www.umg.eu
   logo: Logo-UMG.gif
 - name: Vidal MMI
+  website: https://www.mmi.de
   logo: Logo-vidal-mmi-landscape.png
   logo_netzwerk: Logo-vidal-mmi-logo.png
 - name: ViREQ
+  website: https://www.vireq.com
   logo: Logo-ViREQLogo_ClaimGruAntra_622.png
 - name: Vistec
+  website: https://www.vistec-ag.de
   logo: Logo-Vistec_Logo.png
 - name: vitagroup
+  website: https://www.vitagroup.ag
   logo: Logo_Vitagroup-Health_Dialog_3_zeilig_pos_4C21.jpg
 - name: Vitalograph
+  website: https://www.vitalograph.de
   logo: Logo-Vitalograph.jpg
-- name: Zi
+- name: Zi – Zentralinstitut für die kassenärztliche Versorgung
+  website: https://www.zi.de
   logo: Logo-ZI_RGB_230303.jpg
-- name: zis
+- name: ZIS
+  website: https://www.zis-gmbh.net
   logo: Logo-zis2.png
 - name: zollsoft
+  website: https://www.zollsoft.de
   logo: Logo-zollsoft_logo1.svg
 - name: BS Software Development
+  website: https://www.bs-sd.de
   logo: Logo-BS-Software-Development.png
 - name: MEDIVISE Healthcare
+  website: https://www.medivise.de
   logo: Logo-Medivise.png
 - name: opta data Gruppe
+  website: https://www.optadata.de
   logo: Logo-optadata-Gruppe.png
 - name: samedi
+  website: https://www.samedi.com
   logo: Logo-samedi.png
 personen:
 - name: Antpöhler, Gottfried

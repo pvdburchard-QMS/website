@@ -31,8 +31,10 @@ Diese Bereiche deshalb **nicht** im HTML unter `site/` ändern – dort
 2. In `data/mitglieder.yml` unter `unternehmen:` ergänzen:
    ```yaml
    - name: Beispiel GmbH
+     website: https://www.beispiel.de
      logo: Logo-Beispiel.png
    ```
+   Mit `website` wird das Logo auf beiden Seiten klickbar (öffnet in neuem Tab).
    Die Reihenfolge ist egal, die Website sortiert alphabetisch und verteilt
    die Logos automatisch auf die Karussell-Folien („Mitglieder A bis D“ …).
 

@@ -66,7 +66,7 @@ def speichere(page, soup):
     (OUT / page).write_text(str(soup), encoding="utf-8")
 
 
-def logo_item(vorlage, name, datei):
+def logo_item(vorlage, name, datei, website=None):
     item = copy.copy(vorlage)
     img = item.find("img")
     b, h = bildgroesse(datei)
@@ -77,6 +77,16 @@ def logo_item(vorlage, name, datei):
     img["data-image-height"] = str(h)
     for k in ("src", "srcset", "data-srcset"):
         img.attrs.pop(k, None)
+    if website:
+        if not re.match(r"https?://", website):
+            fehler.append(f"Website von {name} muss mit https:// beginnen: {website}")
+        a = BeautifulSoup("", "html.parser").new_tag(
+            "a", href=website, target="_blank", rel="noopener",
+            title=f"Website von {name} öffnen")
+        a["aria-label"] = f"{name} (Website, öffnet in neuem Tab)"
+        a["style"] = "display:block"
+        img["title"] = f"{name} – Website öffnen"
+        img.wrap(a)
     return item
 
 
@@ -140,7 +150,7 @@ def baue_netzwerk(orgs, personen):
         folie.find("h4").string = bereich(chunk)
         rep = folie.find(class_="u-repeater")
         vorlage = rep.find(class_="u-repeater-item")
-        fuelle_repeater(rep, [logo_item(vorlage, o["name"], o.get("logo_netzwerk") or o["logo"]) for o in chunk])
+        fuelle_repeater(rep, [logo_item(vorlage, o["name"], o.get("logo_netzwerk") or o["logo"], o.get("website")) for o in chunk])
     # Punkte unter dem Karussell
     ol = car.find("ol", class_="u-carousel-indicators")
     lis = ol.find_all("li")
@@ -171,7 +181,7 @@ def baue_mitgliederliste(orgs, personen):
     for liste, chunk in zip(listen, teile):
         rep = liste.find(class_="u-repeater")
         vorlage = rep.find(class_="u-repeater-item")
-        fuelle_repeater(rep, [logo_item(vorlage, o["name"], o["logo"]) for o in chunk])
+        fuelle_repeater(rep, [logo_item(vorlage, o["name"], o["logo"], o.get("website")) for o in chunk])
     person_items(soup.find(id="c-persons").find(class_="u-repeater"), personen)
     speichere("Mitgliederliste.html", soup)
 
