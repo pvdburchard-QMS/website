@@ -1,0 +1,66 @@
+# Veröffentlicht die Website per verschlüsseltem FTP (FTPS) auf www.qms-standards.de.
+#
+# Zugangsdaten kommen aus den Repository-Secrets FTP_SERVER, FTP_USERNAME,
+# FTP_PASSWORD und der Variable FTP_ZIELORDNER (Settings → Secrets and variables → Actions).
+#
+# Vorerst nur von Hand startbar: Actions → "Live-Website per FTP veröffentlichen"
+# → "Run workflow". Standard ist ein Probelauf, der nur auflistet, was
+# hochgeladen würde. Für den echten Upload "Probelauf" abwählen.
+#
+# Sicherheit: Das Werkzeug merkt sich auf dem Server (Datei
+# .ftp-deploy-sync-state.json), welche Dateien es selbst hochgeladen hat, und
+# löscht höchstens solche. Fremde Dateien (.htaccess, .well-known, alte PDFs …)
+# bleiben unangetastet.
+name: Live-Website per FTP veröffentlichen
+
+on:
+  workflow_dispatch:
+    inputs:
+      probelauf:
+        description: 'Probelauf (nur anzeigen, nichts hochladen)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ftp-live
+  cancel-in-progress: false
+
+jobs:
+  ftp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Website bauen (Mitglieder und News aus data/)
+        run: |
+          pip install --quiet beautifulsoup4 pyyaml pillow
+          python scripts/build.py
+      - name: Zielordner prüfen
+        id: ziel
+        env:
+          ZIEL: ${{ vars.FTP_ZIELORDNER }}
+        run: |
+          if [ -z "${{ secrets.FTP_SERVER }}" ] || [ -z "${{ secrets.FTP_USERNAME }}" ] || [ -z "${{ secrets.FTP_PASSWORD }}" ]; then
+            echo "::error::Secrets FTP_SERVER, FTP_USERNAME oder FTP_PASSWORD fehlen"; exit 1
+          fi
+          ZIEL="${ZIEL:-/}"
+          case "$ZIEL" in */) ;; *) ZIEL="$ZIEL/";; esac
+          echo "dir=$ZIEL" >> "$GITHUB_OUTPUT"
+          echo "Zielordner: $ZIEL"
+      - name: Hochladen (FTPS)
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          local-dir: ./_site/
+          server-dir: ${{ steps.ziel.outputs.dir }}
+          dry-run: ${{ inputs.probelauf }}
+          log-level: standard
